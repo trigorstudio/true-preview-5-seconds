@@ -1,0 +1,28 @@
+{
+  "name": "La chaîne alimentaire",
+  "createdAt": "2026-12-29T22:43:48.094Z",
+  "jeu": {
+    "nom": "La chaîne alimentaire",
+    "consigne": {
+      "fr": "Attrape les fromages !",
+      "en": "Catch the cheese!",
+      "es": "¡Atrapa los quesos!",
+      "de": "Fang den Käse!",
+      "pt": "Apanha os queijos!",
+      "ja": "チーズをとれ！"
+    },
+    "regle": "attraper",
+    "heros": "🐭",
+    "cible": "🧀",
+    "piege": "🐱",
+    "fond": "jaune",
+    "nombre": 3,
+    "vitesse": 2,
+    "mouvement": "fixe"
+  },
+  "description": "Mini-jeu de 5 secondes : La chaîne alimentaire. Consigne : « Attrape les fromages ! ». Règle : déplacer le héros en bas pour attraper toutes les cibles qui tombent, sans les pièges. Emojis : heros 🐭, cible 🧀, piege 🐱. Un robot a vérifié qu’il peut être gagné.",
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "souris doit atraper le fromage PUIS chat doit atraper la souris PUIS chien doit atraper le chat",
+  "supersedes": []
+}
