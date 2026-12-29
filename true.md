@@ -2,12 +2,13 @@
 
 ## Nature du projet
 
-Un jeu fait de mini-jeux de 5 secondes inventés par les joueurs. Chaque contribution ajoute un mini-jeu : une consigne très courte, une règle simple et des emojis. Les mini-jeux s’enchaînent au hasard, de plus en plus vite.
+Un jeu fait de mini-jeux de 5 secondes inventés par les joueurs. Chaque contribution ajoute un mini-jeu, ou modifie un mini-jeu déjà publié par la même personne : une consigne très courte, une règle simple et des emojis. Les mini-jeux s’enchaînent au hasard, de plus en plus vite.
 
 ## Conseils au contributeur
 
-1. L’action : toucher, éviter, attraper, trouver, marteler, arrêter, glisser ou réagir.
-2. Les personnages et objets : un chat, une pizza, un réveil…
+1. L’action : toucher, éviter, attraper, trouver, marteler, arrêter, glisser, réagir ou sauter.
+2. Pour modifier un de vos mini-jeux, donnez son nom et ce qui change.
+3. Les personnages et objets : un chat, une pizza, un réveil…
 
 ## Public et modération (obligatoire)
 
