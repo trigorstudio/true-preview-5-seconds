@@ -1,0 +1,27 @@
+{
+  "name": "Panda planeur",
+  "createdAt": "2026-12-29T20:41:40.277Z",
+  "jeu": {
+    "nom": "Panda planeur",
+    "consigne": {
+      "fr": "Glisse le panda sur les pièces",
+      "en": "Slide the panda onto the coins",
+      "es": "Desliza el panda a las monedas",
+      "de": "Zieh den Panda zu den Münzen",
+      "pt": "Arraste o panda até as moedas",
+      "ja": "パンダをコインへ滑らせろ"
+    },
+    "regle": "trainer",
+    "heros": "🐼",
+    "cible": "🪙",
+    "piege": "💣",
+    "fond": "vert",
+    "vitesse": 2,
+    "mouvement": "fixe"
+  },
+  "description": "Mini-jeu de 5 secondes : Panda planeur. Consigne : « Glisse le panda sur les pièces ». Règle : glisser le héros jusqu’à la cible, sans toucher de piège. Emojis : heros 🐼, cible 🪙, piege 💣. Un robot a vérifié qu’il peut être gagné.",
+  "scope": "cell",
+  "author": "Trigor#839737655772",
+  "note": "le jeu panda planeur il faut le retaper, c'est pas les items qui tombent, les objets sont statiques, le panda quand on clic il saute en suivant un peu la souris il faut essayer d'avoir toutes les pièces d'un coup",
+  "supersedes": []
+}
